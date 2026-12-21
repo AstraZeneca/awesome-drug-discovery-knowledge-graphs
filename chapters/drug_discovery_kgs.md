@@ -17,6 +17,14 @@
   - [[Construction Code]](https://github.com/mims-harvard/optimuskg)
   - [[Website]](https://optimuskg.ai)
 
+- **Vitiligo Initiative Knowledge Graph (Zenodo 2026)**
+  - Sirin, Recep.
+  - *Note: Disease-specific KG focused on vitiligo.*
+  - [[Preprint & Archival Snapshot]](https://doi.org/10.5281/zenodo.25452855)
+  - [[Dataset Download]](https://huggingface.co/datasets/re-cep/vitiligo-knowledge-graph)
+  - [[Construction Code]](https://github.com/recepsirin/vitiligo-initiative)
+  - [[Website]](https://huggingface.co/spaces/re-cep/vitiligo-curative-discovery)
+
 ### 2024
 
 - **HealX KG - Open Source Version (Nature Communications 2024)**
