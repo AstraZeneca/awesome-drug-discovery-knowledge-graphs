@@ -17,6 +17,13 @@
   - [[Construction Code]](https://github.com/mims-harvard/optimuskg)
   - [[Website]](https://optimuskg.ai)
 
+- **Open Medical Reasoning — WHO ATC Clinical Drug-Drug Interaction Safety KG (arXiv 2026)**
+  - Tim Frey & Christian Schmitt
+  - [[Paper]](https://arxiv.org/abs/2612.11826)
+  - [[Dataset Download]](https://github.com/neurosymbolic-ai/open-medical-reasoning/tree/main/who-atc-clinical-drug-interaction-safety)
+  - [[Construction Code]](https://github.com/neurosymbolic-ai/open-medical-reasoning)
+  - [[Website]](https://ypipe.com/reasoning/open-medical-reasoning/who-atc-clinical-drug-interaction-safety/)
+
 ### 2024
 
 - **HealX KG - Open Source Version (Nature Communications 2024)**
