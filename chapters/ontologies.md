@@ -36,7 +36,7 @@
 
 ## Drug Discovery
 
-- **Drug Target Ontology Ontology (DTO) (Biomedical Semantics  2017)**
+- **Drug Target Ontology (DTO) (Biomedical Semantics  2017)**
   - Lin, Yu, Saurabh Mehta, Hande Küçük-McGinty, John Paul Turner, Dusica Vidovic, Michele Forlin, Amar Koleti et al.
   - [[Paper]](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0161-x)
   - [[Website]](http://drugtargetontology.org/)
